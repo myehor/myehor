@@ -1,3 +1,5 @@
+<img width="100%" height="250" alt="Profile Banner" src="https://github.com/user-attachments/assets/9f49eaaf-d18a-406e-b8fa-6e6be93924c4" />
+
 # Welcome to my GitHub Profile!
 ## About Me
 
