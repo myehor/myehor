@@ -19,3 +19,38 @@ Currently, I'm deepening my knowledge of frontend development while also explori
 - Advanced React concepts <img width="20" height="20" alt="react" src="https://github.com/user-attachments/assets/06b69a13-5ed8-4f79-bedd-b0a0e9b116db" />
 - Backend development with Node.js <img width="20" height="20" alt="node" src="https://github.com/user-attachments/assets/8bf69db8-b631-499a-bfc1-643cb245290b" />
 - Working with databases and APIs <img width="20" height="20" alt="development" src="https://github.com/user-attachments/assets/92574b6b-d7db-4953-996e-02a97b968ff7" />
+
+## My Tech Stack
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
+      <br>HTML5
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
+      <br>CSS3
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" width="45" height="45" alt="SCSS" />
+      <br>SCSS
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
+      <br>JavaScript
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" alt="Git" />
+      <br>Git
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="45" height="45" alt="Figma" />
+      <br>Figma
+    </td>
+    <td align="center">
+      <img src="https://cdn-icons-png.flaticon.com/512/2772/2772128.png?utm_source=chatgpt.com" width="45" height="45" alt="SQL" />
+      <br>SQL
+    </td>
+  </tr>
+</table>
